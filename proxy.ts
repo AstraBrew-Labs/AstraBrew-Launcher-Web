@@ -19,6 +19,7 @@ export function proxy(request: NextRequest) {
     pathname.startsWith("/_vercel/insights/") ||
     pathname === "/cdn-cgi/rum" ||
     pathname === "/llms.txt" ||
+    pathname === "/baidu_verify_codeva-M6lecuQE5q.html" ||
     pathname.startsWith("/.well-known/") ||
     ["/icon.svg", "/file.svg", "/globe.svg", "/next.svg", "/vercel.svg", "/window.svg"].includes(pathname) ||
     localeFromPath(pathname)
